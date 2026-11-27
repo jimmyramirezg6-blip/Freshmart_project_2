@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.streamlit/
+*.pyc
+data/silver/
+data/gold/
+.venv/
+*/data/.csv
